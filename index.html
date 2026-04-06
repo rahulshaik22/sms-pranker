@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMS Pranker</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f8f8f8; }
+        h1 { color: #333; }
+        .prank-option { margin: 20px 0; border: 1px solid #ccc; padding: 15px; background-color: white; border-radius: 5px; }
+        button { padding: 10px 15px; color: white; background-color: #5c67f2; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background-color: #4b54e1; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to SMS Pranker</h1>
+    <div class="prank-option">
+        <h2>Food Delivery OTP Prank</h2>
+        <p>Enter the phone number to send a fake food delivery OTP.</p>
+        <input type="text" placeholder="Enter phone number" id="food-phone" />
+        <button onclick="sendFoodOTP()">Send OTP</button>
+    </div>
+    <div class="prank-option">
+        <h2>Shopping OTP Prank</h2>
+        <p>Enter the phone number to send a fake shopping OTP.</p>
+        <input type="text" placeholder="Enter phone number" id="shopping-phone" />
+        <button onclick="sendShoppingOTP()">Send OTP</button>
+    </div>
+    <script>
+        function sendFoodOTP() {
+            const phone = document.getElementById('food-phone').value;
+            alert(`Sending fake food delivery OTP to ${phone}`);
+            // Implement actual send logic here.
+        }
+        function sendShoppingOTP() {
+            const phone = document.getElementById('shopping-phone').value;
+            alert(`Sending fake shopping OTP to ${phone}`);
+            // Implement actual send logic here.
+        }
+    </script>
+</body>
+</html>
